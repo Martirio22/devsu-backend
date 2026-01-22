@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: cbanc-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ptecnica
+      POSTGRES_USER: ptecnica
+      POSTGRES_PASSWORD: "ptecnica."
+    ports:
+      - "5433:5432"
+    volumes:
+      - cbanc_pgdata:/var/lib/postgresql/data
+
+volumes:
+  cbanc_pgdata:

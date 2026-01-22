@@ -1,0 +1,15 @@
+package com.ptec.cbanc.presentacion.dto.response;
+
+import lombok.Data;
+
+@Data
+public class PersonaResponseDTO {
+
+	private Long idPersona;
+	private String nombre;
+	private String genero;
+	private int edad;
+	private String identificacion;
+	private String direccion;
+	private String telefono;
+}
